@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "AstraTag"
+version = "2.0.0"
+description = "Local multi-label image library and DINOv3 character classification"
+requires-python = ">=3.12"
+dependencies = [
+    "Pillow>=10",
+    "pillow-heif>=0.18",
+]
+
+[project.optional-dependencies]
+gui = [
+    "PySide6>=6.8",
+    "pypinyin>=0.50",
+    "send2trash>=1.8",
+]
+training = [
+    "torch>=2.6",
+    "torchvision>=0.21",
+    "transformers>=5.0",
+    "peft>=0.17",
+    "huggingface-hub>=1.0",
+    "safetensors>=0.4",
+    "numpy>=1.26",
+    "scikit-learn>=1.4",
+    "tqdm>=4.66",
+]
+dev = [
+    "pytest>=8",
+    "ruff>=0.9",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["astratag*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

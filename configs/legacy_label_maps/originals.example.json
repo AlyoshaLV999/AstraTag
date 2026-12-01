@@ -1,0 +1,40 @@
+[
+  {
+    "dataset": "example_series",
+    "folder": "character_a",
+    "tags": [
+      {
+        "kind": "character",
+        "namespace": "example_series",
+        "name": "Character A"
+      }
+    ]
+  },
+  {
+    "dataset": "example_series",
+    "folder": "character_b",
+    "tags": [
+      {
+        "kind": "character",
+        "namespace": "example_series",
+        "name": "Character B"
+      }
+    ]
+  },
+  {
+    "dataset": "example_series",
+    "folder": "pair_ab",
+    "tags": [
+      {
+        "kind": "character",
+        "namespace": "example_series",
+        "name": "Character A"
+      },
+      {
+        "kind": "character",
+        "namespace": "example_series",
+        "name": "Character B"
+      }
+    ]
+  }
+]
